@@ -1,0 +1,1 @@
+{"name": "RCI storage", "short_name": "RCI Bins", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1a5b1c", "theme_color": "#1a5b1c", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}

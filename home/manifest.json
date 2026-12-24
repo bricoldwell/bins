@@ -1,0 +1,1 @@
+{"name": "Storage bins", "short_name": "Home Bins", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f4f2ec", "theme_color": "#f4f2ec", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
